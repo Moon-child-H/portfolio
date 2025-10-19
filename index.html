@@ -1,53 +1,77 @@
 <!DOCTYPE html>
-<html lang="en"  class="scroll-smooth">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio</title>
-    <!-- <link href="../src/output.css" rel="stylesheet"> -->
-     <script src="https://cdn.tailwindcss.com"></script>
-     
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body class="text-white font-Poppins">
+    <!-- Header -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 md:px-24 py-2 bg-gradient-to-l from-[#0b1120] to-[#1b2741] text-white"
+    >
+      <div class="flex items-center">
+        <div
+          class="h-11 w-11 bg-cyan-400 rounded-full flex items-center justify-center font-bold text-xl"
+        >
+          H
+        </div>
+        <p class="font-semibold p-1">Hafeza</p>
+      </div>
+      <button id="menu-btn" class="md:hidden text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+      <nav
+        id="menu"
+        class="hidden md:flex flex-col md:flex-row md:items-center md:space-x-10 absolute md:static top-[70px] left-0 w-full md:w-auto bg-[#1b2741] md:bg-transparent p-6 md:p-0 z-50"
+      >
+        <a
+          href="#home"
+          class="block py-2 md:py-0 hover:text-cyan-400 hover:underline underline-offset-4"
+          >Home</a
+        >
+        <a
+          href="#about"
+          class="block py-2 md:py-0 hover:text-cyan-400 hover:underline underline-offset-4"
+          >About me</a
+        >
+        <a
+          href="#skill"
+          class="block py-2 md:py-0 hover:text-cyan-400 hover:underline underline-offset-4"
+          >Skills</a
+        >
+        <a
+          href="#project"
+          class="block py-2 md:py-0 hover:text-cyan-400 hover:underline underline-offset-4"
+          >Projects</a
+        >
+        <a
+          href="#contact"
+          class="block md:ml-20 px-5 py-2 mt-4 md:mt-0 rounded-full bg-cyan-400 hover:bg-white hover:text-cyan-400 text-center"
+          >Contact</a
+        >
+      </nav>
+    </header>
 
-    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
-     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const menu = document.getElementById("menu");
+      menuBtn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+    </script>
 
-</head>
- <body class=" text-white font-Poppins	"></body>
-  
-<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 md:px-24 py-2 bg-gradient-to-l from-[#0b1120] to-[#1b2741] text-white">
- 
-  <div class="flex items-center">
-    <div class="h-11 w-11 bg-cyan-400 rounded-full flex items-center justify-center font-bold text-xl">H</div>
-    <p class="font-semibold p-1">Hafeza</p>
-  </div>
-
-  
-  <button id="menu-btn" class="md:hidden text-2xl">
-    <i class="fas fa-bars"></i>
-  </button>
-
-
-  <nav id="menu" class="hidden md:flex flex-col md:flex-row md:items-center md:space-x-10 absolute md:static top-[70px] left-0 w-full md:w-auto bg-[#1b2741] md:bg-transparent p-6 md:p-0 z-50">
-    <a href="#home" class="block py-2 md:py-0 hover:text-cyan-400 hover:underline underline-offset-4">Home</a>
-    <a href="#about" class="block py-2 md:py-0 hover:text-cyan-400 hover:underline underline-offset-4">About me</a>
-    <a href="#skill" class="block py-2 md:py-0 hover:text-cyan-400 hover:underline underline-offset-4">Skills</a>
-    <a href="#project" class="block py-2 md:py-0 hover:text-cyan-400 hover:underline underline-offset-4">Projects</a>
-    <a href="#contact" class="block md:ml-20 px-5 py-2 mt-4 md:mt-0 rounded-full bg-cyan-400 hover:bg-white hover:text-cyan-400 text-center">Contact</a>
-  </nav>
-</header>
-
-
-<script>
-  const menuBtn = document.getElementById("menu-btn");
-  const menu = document.getElementById("menu");
-
-  menuBtn.addEventListener("click", () => {
-    menu.classList.toggle("hidden");
-  });
-</script>
-
-
-<section
+    <!-- Home Section -->
+    <section
   id="home"
   class="pt-24 bg-gradient-to-l from-[#0b1120] to-[#1b2741] min-h-screen px-6 md:px-24 py-10 flex flex-col-reverse md:flex-row justify-center gap-10 md:gap-20 items-center overflow-hidden w-full"
 >
@@ -55,294 +79,351 @@
     <span class="text-gray-300 p-1 text-xs bg-[#263658] font-medium"
       >HAFEZA SHARIFI</span
     >
-    <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+    <h1 class="text-3xl md:text-5xl font-bold leading-tight">
       HAY! I'M <span class="text-white">HAFEZA</span>
     </h1>
     <h2 class="text-3xl md:text-4xl font-bold text-cyan-400">
       WEB DEVELOPER<span class="animate-pulse"> |</span>
     </h2>
     <p class="text-gray-300 text-sm leading-relaxed">
-      I’m Hafeza,
-      a web lover who lives through code!
-      Every line I write is a piece of my creativity;
-      from stunning designs with Tailwind CSS
-      to implementing smart behaviors with JavaScript.
-      I aim to create experiences that are not only beautiful,
-      but also functional, shine bright, and stay memorable.
-      Welcome to my world!
+      I’m Hafeza, a web lover who lives through code! Every line I write is
+      a piece of my creativity; from stunning designs with Tailwind CSS to
+      implementing smart behaviors with JavaScript. I aim to create
+      experiences that are not only beautiful, but also functional, shine
+      bright, and stay memorable. Welcome to my world!
     </p>
     <div
-      class="flex flex-wrap items-center justify-center md:justify-start gap-3"
+      class="flex flex-wrap items-center justify-center md:justify-start gap-2 sm:gap-3"
     >
-      <a href="#" class="bg-cyan-400 hover:bg-cyan-500 px-5 py-2 rounded-full text-white text-sm flex items-center gap-2">
+      <a
+        href="#"
+        class="bg-cyan-400 hover:bg-cyan-500 px-3 sm:px-5 py-1 sm:py-2 rounded-full text-white text-xs sm:text-sm flex items-center gap-1 sm:gap-2"
+      >
         GET IN TOUCH <i class="fas fa-arrow-right"></i>
       </a>
       <a
         href="#"
-        class="bg-blue-400 text-white rounded-full w-10 h-10 flex items-center justify-center"
+        class="bg-blue-400 text-white rounded-full w-8 h-8 sm:w-10 sm:h-10 flex items-center justify-center text-xs sm:text-base"
         ><i class="fab fa-facebook-f"></i
       ></a>
-      <a href="#" class="bg-pink-600 text-white text-2xl rounded-full w-10 h-10 flex items-center justify-center"><i class="fab fa-instagram"></i></a>
-      <a href="#" class="bg-blue-500 text-white rounded-full w-10 h-10 flex items-center justify-center"><i class="fab fa-linkedin-in"></i></a>
+      <a
+        href="#"
+        class="bg-pink-600 text-white rounded-full w-8 h-8 sm:w-10 sm:h-10 flex items-center justify-center text-xs sm:text-2xl"
+        ><i class="fab fa-instagram"></i
+      ></a>
+      <a
+        href="#"
+        class="bg-blue-500 text-white rounded-full w-8 h-8 sm:w-10 sm:h-10 flex items-center justify-center text-xs sm:text-base"
+        ><i class="fab fa-linkedin-in"></i
+      ></a>
     </div>
   </div>
 
-  <div class="relative w-64 h-64 sm:w-72 sm:h-72 md:w-96 md:h-96 flex items-center justify-center mb-10 md:mb-0">
-    <div class="rounded-full border-[26px] border-white shadow-[0_-10px_25px_rgba(255,255,255,0.4)] absolute w-[115%] h-[115%]"></div>
-    <img src="image/girl.png" alt="Hafeza" class="object-cover relative top-12 z-10"/>
+  <div
+    class="relative w-48 sm:w-64 md:w-96 h-48 sm:h-72 md:h-96 flex items-center justify-center mb-10 md:mb-0"
+  >
+    <div
+      class="rounded-full border-[26px] border-white shadow-[0_-10px_25px_rgba(255,255,255,0.4)] absolute w-[115%] h-[115%]"
+    ></div>
+    <img
+      src="image/girl.png"
+      alt="Hafeza"
+      class="object-cover relative top-12 z-10"
+    />
   </div>
 </section>
 
+    <div class="h-[50px] bg-[#042646]"></div>
 
-
-<div class="h-[50px] bg-[#042646]"></div>
-
-<section id="about" class="bg-gradient-to-l from-[#0b1120] to-[#1b2741] px-6 md:px-24 py-10 md:py-0 h-auto md:h-[600px] flex flex-col md:flex-row justify-center items-center gap-10 md:gap-16">
-  
+    <!-- About Section -->
+    <section
+  id="about"
+  class="bg-gradient-to-l from-[#0b1120] to-[#1b2741] px-4 sm:px-6 md:px-24 py-10 md:py-0 h-auto md:h-[600px] flex flex-col md:flex-row justify-center items-center gap-10 md:gap-16"
+>
   <div class="w-full md:w-1/2 flex justify-center">
-    <div class="w-[250px] sm:w-[300px] md:w-[350px] h-[380px] sm:h-[420px] md:h-[450px] rounded-3xl bg-[rgba(45,81,120,0.4)] backdrop-blur-xl border-2 border-[rgba(61,100,141,0.4)] shadow-lg p-4">
-      <img src="image/photo.png" class="  mx-auto mt-2 sm:mt-4 md:mt-6">
+    <div
+      class="w-64 sm:w-72 md:w-[350px] h-80 sm:h-96 md:h-[450px] rounded-3xl bg-[rgba(45,81,120,0.4)] backdrop-blur-xl border-2 border-[rgba(61,100,141,0.4)] shadow-lg p-6 sm:p-6"
+    >
+      <img src="image/photo.png" class="mx-auto mt-6 w-full h-full max-w-full max-h-full object-cover " />
     </div>
   </div>
 
   <div class="w-full md:w-1/2 space-y-6 text-center md:text-left">
     <span class="text-gray-300 p-1 text-[12px] bg-[#263658] font-medium">ABOUT ME</span>
     <h1 class="text-3xl sm:text-4xl font-bold leading-tight">
-      I AM AVAILALE FOR <span class="text-cyan-400">WEB DEVELOPING</span> PROJECTS
+      I AM AVAILALE FOR
+      <span class="text-cyan-400">WEB DEVELOPING</span> PROJECTS
     </h1>
     <p class="text-gray-300 text-sm leading-relaxed">
-      Hello! I’m Hafeza, a web developer passionate about creating clean, responsive, and user-friendly websites.
-      My proficiency in HTML, CSS, JavaScript, and frameworks like Tailwind CSS helps me build digital experiences that are both beautiful and highly functional.
-
-      I enjoy solving problems through coding and am always learning new technologies to stay up-to-date in the fast-paced world of web development.
-      My goal is to turn ideas into interactive realities that delight users and help businesses grow.
-
-      When I’m not coding, I like exploring new design trends, reading tech blogs, or enjoying a good cup of coffee.
+      Hello! I’m Hafeza, a web developer passionate about creating clean,
+      responsive, and user-friendly websites. My proficiency in HTML, CSS,
+      JavaScript, and frameworks like Tailwind CSS helps me build digital
+      experiences that are both beautiful and highly functional. I enjoy
+      solving problems through coding and am always learning new
+      technologies to stay up-to-date in the fast-paced world of web
+      development. My goal is to turn ideas into interactive realities that
+      delight users and help businesses grow. When I’m not coding, I like
+      exploring new design trends, reading tech blogs, or enjoying a good
+      cup of coffee.
     </p>
-    <a href="#contact" class="bg-cyan-400 hover:bg-cyan-500 px-5 py-2 rounded-full text-white text-sm">
+    <a
+      href="#contact"
+      class="bg-cyan-400 hover:bg-cyan-500 px-5 py-2 rounded-full text-white text-sm inline-block mt-4"
+    >
       GET IN TOUCH <i class="fas fa-arrow-right"></i>
     </a>
   </div>
-
 </section>
 
+    <!-- Skills Section -->
+    <section
+      id="skill"
+      class="min-h-screen bg-gradient-to-l from-[#051c31] to-[#082e52] pt-10 px-4 sm:px-6">
+  <h1 class="text-center text-3xl sm:text-4xl font-bold text-white mt-4">
+    MY WORK SKILLS
+  </h1>
+  <p class="text-center text-gray-300 text-sm sm:text-base mt-4 max-w-2xl mx-auto">
+    I'm a creative web developer who loves building modern, responsive, and
+    user-friendly websites. Always learning new technologies to improve my
+    work and create better digital experiences.
+  </p>
 
-<section id="skill" class="min-h-screen bg-gradient-to-l from-[#051c31] to-[#082e52] pt-16 px-4 sm:px-6">
-  <h1 class="text-center text-4xl font-bold text-white mt-10">MY SKILLS</h1>
-
-  <div class="mt-24 max-w-6xl mx-auto flex flex-wrap justify-center gap-3 sm:gap-5 lg:gap-6 ">
-    <!-- HTML -->
-    <div class="bg-gray-700 rounded-xl flex flex-col items-center justify-center text-white aspect-square p-4 max-w-[180px] w-full sm:w-[45%] md:w-[30%] lg:w-[22%]">
-      <i class="fab fa-html5 text-red-700 text-7xl sm:text-8xl"></i>
-      <p class="pt-2 text-lg sm:text-xl">HTML</p>
+  <!-- ردیف اول -->
+  <div class="flex flex-wrap justify-center gap-4  sm:gap-6 mt-10">
+    <div class="border border-gray-700 p-4 rounded-md w-1/2 sm:w-32 text-center">
+      <span><i class="fab fa-html5 fa-3x sm:fa-4x text-orange-500"></i></span>
+      <p class="my-2 text-sm sm:text-base">HTML</p>
+      <p class="bg-cyan-400 px-4 py-1 w-24 sm:w-28 mx-auto rounded-md text-sm">100%</p>
     </div>
-
-    <!-- CSS -->
-    <div class="bg-gray-700 rounded-xl flex flex-col items-center justify-center text-white aspect-square p-4 max-w-[180px] w-full sm:w-[45%] md:w-[30%] lg:w-[22%]">
-      <i class="fab fa-css3-alt text-blue-400 text-7xl sm:text-8xl"></i>
-      <p class="pt-2 text-lg sm:text-xl">CSS</p>
+    <div class="border border-gray-700 p-4 rounded-md w-1/2 sm:w-32 text-center">
+      <span><i class="fab fa-css3-alt fa-3x sm:fa-4x text-blue-600"></i></span>
+      <p class="my-2 text-sm sm:text-base">CSS</p>
+      <p class="bg-cyan-400 px-4 py-1 w-24 sm:w-28 mx-auto rounded-md text-sm">90%</p>
     </div>
-
-    <!-- Tailwind -->
-    <div class="bg-gray-700 rounded-xl flex flex-col items-center justify-center text-white aspect-square p-4 max-w-[180px] w-full sm:w-[45%] md:w-[30%] lg:w-[22%]">
-      <img src="image/tailwind.png" class="w-24 sm:w-28" />
-      <p class="pt-2 text-lg sm:text-xl">TailwindCSS</p>
+    <div class="border border-gray-700 p-4 rounded-md w-1/2 sm:w-32 text-center">
+      <span><i class="fas fa-mobile-alt fa-3x sm:fa-4x text-pink-400"></i></span>
+      <p class="my-2 text-sm sm:text-base">Responsive</p>
+      <p class="bg-cyan-400 px-4 py-1 w-24 sm:w-28 mx-auto rounded-md text-sm">80%</p>
     </div>
+  </div>
 
-    <!-- Javascript -->
-    <div class="bg-gray-700 rounded-xl flex flex-col items-center justify-center text-white aspect-square p-4 max-w-[180px] w-full sm:w-[45%] md:w-[30%] lg:w-[22%]">
-      <i class="fab fa-js text-yellow-400 text-7xl sm:text-8xl"></i>
-      <p class="pt-2 text-lg sm:text-xl">Javascript</p>
+  <!-- ردیف دوم -->
+  <div class="flex flex-wrap justify-center gap-4 sm:gap-6 mt-8">
+    <div class="border border-gray-700 p-4 rounded-md w-1/2 sm:w-32 text-center">
+      <span><i class="fab fa-js-square fa-3x sm:fa-4x text-yellow-400"></i></span>
+      <p class="my-2 text-sm sm:text-base">JavaScript</p>
+      <p class="bg-cyan-400 px-4 py-1 w-24 sm:w-28 mx-auto rounded-md text-sm">75%</p>
+    </div>
+    <div class="border border-gray-700 p-4 rounded-md w-1/2 sm:w-32 text-center">
+      <span><i class="fab fa-react fa-3x sm:fa-4x text-blue-400"></i></span>
+      <p class="my-2 text-sm sm:text-base">React</p>
+      <p class="bg-cyan-400 px-4 py-1 w-24 sm:w-28 mx-auto rounded-md text-sm">80%</p>
+    </div>
+    <div class="border border-gray-700 p-4 rounded-md w-1/2 sm:w-32 text-center">
+      <span><i class="fab fa-github fa-3x sm:fa-4x text-white"></i></span>
+      <p class="my-2 text-sm sm:text-base">GitHub</p>
+      <p class="bg-cyan-400 px-4 py-1 w-24 sm:w-28 mx-auto rounded-md text-sm">60%</p>
     </div>
   </div>
 </section>
 
 
-
-
-<section id="project" class="bg-gradient-to-l from-[#0b1120] to-[#1b2741] px-4 md:px-24 pt-16 min-h-screen">
-  
+<!-- Projects Section -->
+<section id="project" class="bg-gradient-to-l from-[#0b1120] to-[#1b2741] px-4 md:px-24 pt-16">
   <div class="mb-8 text-center md:text-left">
-  <p class="text-gray-100 inline-block px-3 py-1 text-[12px] bg-[#263658] font-medium">MY WORK</p>
-  <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">RECENT PROJECTS</h2>
-</div>
+    <p class="text-gray-100 inline-block px-3 py-1 text-[12px] bg-[#263658] font-medium">MY WORK</p>
+    <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">RECENT PROJECTS</h2>
+  </div>
 
-  <!-- پروژه‌ها -->
-  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 place-items-center">
-    <!-- Card 1 -->
-    <div class="bg-gray-100 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
+  <!-- Grid Projects -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 place-items-center">
+
+    <!-- Project Card 1 -->
+    <div class="bg-gray-200 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
       <div class="overflow-hidden rounded-md">
-        <img src="image/company.jpg.jpg"
-             class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
+        <img src="image/company.jpg.jpg" class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
       </div>
-      <div class="flex items-center justify-between ">
+      <div class="flex items-center justify-between mt-2">
         <div>
-          <p class="text-black font-bold mt-2  text-xl">HTML & CSS</p>
-          <p class="text-black  font-semibold">Company Website</p>
+          <p class="text-black font-bold text-xl">HTML & CSS</p>
+          <p class="text-black font-semibold">Company Website</p>
         </div>
         <a href="https://hafeza-myproject77.netlify.app/">
-          <i class="fas fa-arrow-right text-white bg-[#263658]  hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
+          <i class="fas fa-arrow-right text-white bg-[#263658] hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
         </a>
       </div>
     </div>
 
-    <!-- Card 2 -->
-    <div class="bg-gray-100 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
+    <!-- Project Card 2 -->
+    <div class="bg-gray-200 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
       <div class="overflow-hidden rounded-md">
-        <img src="image/coffee.jpg"
-             class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
+        <img src="image/coffee.jpg" class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
       </div>
-      <div class="flex items-center justify-between ">
+      <div class="flex items-center justify-between mt-2">
         <div>
-          <p class="text-black font-bold mt-2  text-xl">TailwindCSS</p>
-          <p class="text-black  font-semibold">Coffee Website</p>
+          <p class="text-black font-bold text-xl">TailwindCSS</p>
+          <p class="text-black font-semibold">Coffee Website</p>
         </div>
         <a href="https://coffee-website-project-h321.netlify.app/">
-          <i class="fas fa-arrow-right text-white bg-[#263658]  hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
+          <i class="fas fa-arrow-right text-white bg-[#263658] hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
         </a>
       </div>
     </div>
 
-    <!-- Card 3 -->
-    <div class="bg-gray-100 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
+    <!-- Project Card 3 -->
+    <div class="bg-gray-200 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
       <div class="overflow-hidden rounded-md">
-        <img src="image/kitchen.jpg.PNG"
-             class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
+        <img src="image/kitchen.jpg.PNG" class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
       </div>
-      <div class="flex items-center justify-between ">
+      <div class="flex items-center justify-between mt-2">
         <div>
-          <p class="text-black font-bold mt-2  text-xl">TailwindCSS</p>
-          <p class="text-black  font-semibold">kitchen Website</p>
+          <p class="text-black font-bold text-xl">TailwindCSS</p>
+          <p class="text-black font-semibold">Kitchen Website</p>
         </div>
         <a href="https://modern-kitchen-234.netlify.app/">
-          <i class="fas fa-arrow-right text-white bg-[#263658]  hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
+          <i class="fas fa-arrow-right text-white bg-[#263658] hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
         </a>
       </div>
     </div>
-  </div>
 
-  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 place-items-center mt-6">
-    <!-- Card 4 -->
-    <div class="bg-gray-100 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
+    <!-- Project Card 4 -->
+    <div class="bg-gray-200 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
       <div class="overflow-hidden rounded-md">
-        <img src="image/calculator.jpg.PNG"
-             class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
+        <img src="image/culculator.PNG" class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
       </div>
-     
-      <div class="flex items-center justify-between ">
+      <div class="flex items-center justify-between mt-2">
         <div>
-          <p class="text-black font-bold mt-2  text-xl">Javascript</p>
-          <p class="text-black  font-semibold">Calculator</p>
+          <p class="text-black font-bold text-xl">JavaScript</p>
+          <p class="text-black font-semibold">Calculator</p>
         </div>
-       
-        <a href="https://hafeza-myproject77.netlify.app/">
-          <i class="fas fa-arrow-right text-white bg-[#263658]  hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
+        <a href="https://culculator-project-123.netlify.app">
+          <i class="fas fa-arrow-right text-white bg-[#263658] hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
         </a>
       </div>
     </div>
 
-    <!-- Card 5 -->
-    <div class="bg-gray-100 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
+    <!-- Project Card 5 -->
+    <div class="bg-gray-200 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
       <div class="overflow-hidden rounded-md">
-        <img src="image/timer.jpg.jpg"
-             class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
+        <img src="image/timer.jpg.jpg" class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
       </div>
-      <div class="flex items-center justify-between ">
+      <div class="flex items-center justify-between mt-2">
         <div>
-          <p class="text-black font-bold mt-2  text-xl">Javascript</p>
-          <p class="text-black  font-semibold">Timer</p>
+          <p class="text-black font-bold text-xl">JavaScript</p>
+          <p class="text-black font-semibold">Timer</p>
+        </div>
+        <a href="https://timer-project-2373e0.netlify.app/">
+          <i class="fas fa-arrow-right text-white bg-[#263658] hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Project Card 6 -->
+    <div class="bg-gray-200 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
+      <div class="overflow-hidden rounded-md">
+        <img src="image/music.PNG" class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
+      </div>
+      <div class="flex items-center justify-between mt-2">
+        <div>
+          <p class="text-black font-bold text-xl">JavaScript & Tailwind</p>
+          <p class="text-black font-semibold">Music Website</p>
+        </div>
+        <a href="https://music-projct-333.netlify.app">
+          <i class="fas fa-arrow-right text-white bg-[#263658] hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Project Card 7 -->
+    <div class="bg-gray-200 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
+      <div class="overflow-hidden rounded-md">
+        <img src="image/portfolio.PNG" class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
+      </div>
+      <div class="flex items-center justify-between mt-2">
+        <div>
+          <p class="text-black font-bold text-xl">TailwindCSS</p>
+          <p class="text-black font-semibold">Portfolio</p>
+        </div>
+        <a href="https://my-portfolio-123678.netlify.app">
+          <i class="fas fa-arrow-right text-white bg-[#263658] hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Project Card 8 -->
+    <div class="bg-gray-200 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
+      <div class="overflow-hidden rounded-md">
+        <img src="image/weather.PNG" class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
+      </div>
+      <div class="flex items-center justify-between mt-2">
+        <div>
+          <p class="text-black font-bold text-xl">TailwindCSS & Javascript</p>
+          <p class="text-black font-semibold">Weather</p>
         </div>
         <a href="https://coffee-website-project-h321.netlify.app/">
-          <i class="fas fa-arrow-right text-white bg-[#263658]  hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
+          <i class="fas fa-arrow-right text-white bg-[#263658] hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
         </a>
       </div>
     </div>
 
-    <!-- Card 6-->
-    <div class="bg-gray-100 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
+    <!-- Project Card 9 -->
+    <div class="bg-gray-200 p-6 rounded-xl w-full max-w-[400px] h-[350px] overflow-hidden">
       <div class="overflow-hidden rounded-md">
-        <img src="image/nice.jpg"
-             class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
+        <img src="image/nice.jpg" class="h-[250px] w-full object-cover transition-all duration-500 ease-in-out hover:scale-105 hover:brightness-110">
       </div>
-      <div class="flex items-center justify-between ">
+      <div class="flex items-center justify-between mt-2">
         <div>
-          <p class="text-black font-bold mt-2  text-xl">Javascript</p>
-          <p class="text-black  font-semibold">Calm Window</p>
+          <p class="text-black font-bold text-xl">JavaScript</p>
+          <p class="text-black font-semibold">Calm Window</p>
         </div>
-        <a href="hope-project-f36f05.netlify.app">
-          <i class="fas fa-arrow-right text-white bg-[#263658]  hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
+        <a href="https://hope-window-786.netlify.app">
+          <i class="fas fa-arrow-right text-white bg-[#263658] hover:text-blue-900 hover:bg-white rounded-full border p-2 border-blue-800"></i>
         </a>
       </div>
     </div>
+
   </div>
 </section>
 
 
+<!-- Contact Section -->
 <section id="contact" class="min-h-screen bg-gradient-to-l from-[#0b1120] to-[#1b2741] pt-16 px-4 md:px-0 overflow-x-hidden">
   <div class="max-w-[1080px] w-full h-auto md:h-[520px] bg-gradient-to-l from-[#02182c] to-[#042646] text-white mx-auto flex flex-col md:flex-row justify-between relative drop-shadow-[0_2px_4px_rgba(255,255,255,0.3)] rounded-md overflow-hidden">
-    
     <div class="p-8 md:p-14 w-full md:w-[520px] md:ml-24">
       <h1 class="text-3xl md:text-4xl font-bold mb-2">Contact Us</h1>
       <p class="text-gray-300 mb-6 md:mb-8">Feel free to contact us any time. We will get back to you as soon as we can!</p>
-
       <form class="space-y-6">
-        <input type="text" placeholder="Name" class="w-full border-b border-gray-300 focus:outline-none py-2 placeholder-gray-300" />
-        <input type="email" placeholder="Email" class="w-full border-b border-gray-300 focus:outline-none py-2 placeholder-gray-300" />
-        <textarea placeholder="Message" class="w-full border-b border-gray-300 focus:outline-none py-2 placeholder-gray-300 resize-none h-24"></textarea>
+        <input type="text" placeholder="Name" class="w-full px-4 border border-gray-300 focus:outline-none py-2 placeholder-gray-300" />
+        <input type="email" placeholder="Email" class="w-full px-4 border border-gray-300 focus:outline-none py-2 placeholder-gray-300" />
+        <textarea placeholder="Message" class="w-full border px-4 border-gray-300 focus:outline-none py-2 placeholder-gray-300 resize-none h-24"></textarea>
         <button class="bg-cyan-400 text-white px-10 py-2 cursor-pointer text-sm rounded-md font-bold hover:bg-white hover:text-cyan-400 w-full md:w-auto">Send Message</button>
       </form>
     </div>
-
-    <div class="bg-gradient-to-l from-[#02182c] to-[#042646] w-full md:w-[360px] h-auto md:h-[360px] p-8 md:p-12
-                relative md:absolute
-                right-0 top-0 md:top-[80px]
-                drop-shadow-[0_2px_4px_rgba(255,255,255,0.3)] rounded-md
-                overflow-hidden">
+    <div class="bg-gradient-to-l from-[#02182c] to-[#042646] w-full md:w-[360px] h-auto md:h-[360px] p-8 md:p-12 relative md:absolute right-0 top-0 md:top-[80px] drop-shadow-[0_2px_4px_rgba(255,255,255,0.3)] rounded-md overflow-hidden">
       <h2 class="text-xl text-white font-bold mb-6 md:mb-8">Info</h2>
       <div class="space-y-5 text-sm text-gray-300">
-        <div class="flex items-center gap-3">
-          <span>📧</span>
-          <span>marziasahrifi55@gamil.com</span>
-        </div>
-        <div class="flex items-center gap-3">
-          <span>📞</span>
-          <span>0771146385</span>
-        </div>
-        <div class="flex items-center gap-3">
-          <span>🏢</span>
-          <span>8 Meter Street, Herat, Afghanistan</span>
-        </div>
-        <div class="flex items-center gap-3">
-          <span>🕘</span>
-          <span>08:00 - 5:00</span>
-        </div>
+        <div class="flex items-center gap-3"><span>📧</span><span>marziasahrifi55@gamil.com</span></div>
+        <div class="flex items-center gap-3"><span>📞</span><span>0771146385</span></div>
+        <div class="flex items-center gap-3"><span>🏢</span><span>8 Meter Street, Herat, Afghanistan</span></div>
+        <div class="flex items-center gap-3"><span>🕘</span><span>08:00 - 5:00</span></div>
       </div>
-     
     </div>
-
     <div class="bg-cyan-400 w-full md:w-[200px] flex justify-center md:justify-start py-4 px-6 gap-4 items-end mt-2 md:mt-0 mx-auto md:mx-0 rounded-md">
       <a href="#" class="text-black bg-gray-200 p-2 rounded-xl hover:bg-black hover:text-cyan-400 transition duration-500"><i class="fab fa-facebook-f"></i></a>
       <a href="#" class="text-black bg-gray-200 p-2 rounded-xl hover:bg-black hover:text-cyan-400 transition duration-500"><i class="fab fa-instagram"></i></a>
       <a href="#" class="text-black bg-gray-200 p-2 rounded-xl hover:bg-black hover:text-cyan-400 transition duration-500"><i class="fab fa-linkedin-in"></i></a>
     </div>
-
   </div>
 </section>
 
-
+<!-- Footer Section -->
 <section class="min-h-screen bg-gradient-to-l from-[#051c31] to-[#082e52] pt-16 px-4 md:px-0 overflow-x-hidden">
   <div class="w-full max-w-[1080px] h-auto mx-auto">
-    
     <div class="text-center">
       <p class="text-2xl md:text-3xl mb-6 md:mb-10 text-white">Do you want to contact with us?</p>
-      <p class="text-gray-300 text-sm md:text-base">
-        If you are intrested in our partnership and would like to find out some more information,<br class="hidden md:block" />
-        you can contact with us here.
-      </p>
+      <p class="text-gray-300 text-sm md:text-base">If you are interested in our partnership and would like to find out some more information,<br class="hidden md:block" /> you can contact with us here.</p>
     </div>
-
     <div class="flex flex-col md:flex-row justify-between gap-10 md:gap-20 text-gray-300 mt-16 md:mt-24 items-center md:items-start text-center md:text-left">
-      
       <div>
         <h2 class="text-xl md:text-2xl pb-2">Quick link</h2>
         <div class="flex flex-col space-y-3 text-sm">
@@ -353,28 +434,13 @@
           <a href="#contact" class="hover:underline underline-offset-4">Contact</a>
         </div>
       </div>
-
-      
       <div class="space-y-3 text-sm">
         <h2 class="text-xl md:text-2xl">Contact us</h2>
-        <div class="flex justify-center md:justify-start items-center gap-3">
-          <span>📧</span>
-          <span>marziasahrifi55@gamil.com</span>
-        </div>
-        <div class="flex justify-center md:justify-start items-center gap-3">
-          <span>📞</span>
-          <span>0771146385</span>
-        </div>
-        <div class="flex justify-center md:justify-start items-center gap-3">
-          <span>🏢</span>
-          <span>8 Meter Street, Herat, Afghanistan</span>
-        </div>
-        <div class="flex justify-center md:justify-start items-center gap-3">
-          <span>🕘</span>
-          <span>08:00 - 5:00</span>
-        </div>
+        <div class="flex justify-center md:justify-start items-center gap-3"><span>📧</span><span>marziasahrifi55@gamil.com</span></div>
+        <div class="flex justify-center md:justify-start items-center gap-3"><span>📞</span><span>0771146385</span></div>
+        <div class="flex justify-center md:justify-start items-center gap-3"><span>🏢</span><span>8 Meter Street, Herat, Afghanistan</span></div>
+        <div class="flex justify-center md:justify-start items-center gap-3"><span>🕘</span><span>08:00 - 5:00</span></div>
       </div>
-
       <div>
         <h2 class="text-xl md:text-2xl">Follow Me</h2>
         <div class="space-x-2 pt-4">
@@ -383,19 +449,16 @@
           <a href="#" class="text-black bg-gray-300 p-2 rounded-xl hover:bg-gray-500 transition duration-500"><i class="fab fa-linkedin-in"></i></a>
         </div>
       </div>
-
     </div>
-
     <hr class="border-t border-gray-400 mt-10">
-    
     <div class="text-center text-sm text-gray-300">
-      <p class="p-4">CopyRight @2025 Hafeza. All Rights Rserved.</p>
+      <p class="p-4">CopyRight @2025 Hafeza. All Rights Reserved.</p>
     </div>
-    
   </div>
 </section>
-
 
 </body>
 </html>
 
+  </body>
+</html>
